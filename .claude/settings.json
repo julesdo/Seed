@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": ["Bash", "Edit", "Skill(dotai:*)"]
+  },
+  "enableAllProjectMcpServers": true,
+  "extraKnownMarketplaces": {
+    "dotai": {
+      "source": {
+        "source": "github",
+        "repo": "udecode/dotai"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "codex@dotai": true,
+    "ctx@dotai": true,
+    "dotai@dotai": true,
+    "fb@dotai": true,
+    "notification@dotai": true
+  },
+  "hooks": {}
+}
